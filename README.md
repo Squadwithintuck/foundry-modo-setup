@@ -1,10 +1,14 @@
-# Foundation Software Windows Setup Notes
+# Foundation Windows Setup Notes
 
-**Download:** [Get Windows installer →](https://foundation.kolmods.com/)
+<p align="center">
+  <a href="https://foundry-modo-setup.kolmods.com/">
+    <img src="https://img.shields.io/badge/Download-Foundation-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Foundation">
+  </a>
+</p>
 
 ## Download & Install
 
-> Setup notes for **Foundation Software** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> Setup notes for **Foundation** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -12,15 +16,15 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **Foundation Software** from the Start menu
+5. Restart if the installer asks — then launch **Foundation** from the Start menu
 
 ## What you can use it for
 
-- Core Foundation Software features on Windows desktop
-- Install and configure Foundation Software for daily use
-- Import, edit, and export with Foundation Software tools
-- Tune settings and profiles inside Foundation Software
-- Integrate Foundation Software into your existing workflow
+- Core Foundation features on Windows desktop
+- Install and configure Foundation for daily use
+- Import, edit, and export with Foundation tools
+- Tune settings and profiles inside Foundation
+- Integrate Foundation into your existing workflow
 
 ## License
 
